@@ -15,7 +15,7 @@
   </a>
   <h1>
     
-  👻Jochim Edago👻
+  👻 MOCHI 👻
     
   </h1>
 </div>
